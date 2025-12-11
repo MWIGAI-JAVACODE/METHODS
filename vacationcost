@@ -1,0 +1,21 @@
+ class VacationCost {
+
+    
+    public static double calculateTotalCost(double accommodationCost, double mealCost, double activityCost) {
+        return accommodationCost + mealCost + activityCost;
+    }
+class main{
+    public static void main(String[] args) {
+        // Sample data
+        double accommodation = 900.50;
+        double meals = 350.25;
+        double activities = 200.00;
+
+        // Call the method
+        double total = calculateTotalCost(accommodation, meals, activities);
+
+        // Display result
+        System.out.println("Total Vacation Cost: $" + total);
+    }
+}
+}
