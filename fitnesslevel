@@ -1,0 +1,22 @@
+class fitnesslevel(int steps){
+  if(steps>=10000){
+   return "EXELLENT";
+}
+else if(steps>=7000){
+   return "good";
+}
+else if(steps>=4000){
+   return "AVERAGE";
+}
+else {
+   return "POOR";
+}
+public static void main(Strings[]args){
+   Scanner scanner=new Scanner(System.in);
+System.out.println("Enter your steps today");
+
+int steps=new.nextint();
+
+string level=fitnesslevel(int steps);
+System.out.println("Your fitnesss level:"+level);
+}
